@@ -1,0 +1,15 @@
+/venv
+/tmp
+.env
+.gitignore
+README.md
+setup_env.ps1
+init_db.py
+benchmark.py        
+reproduce_error.py
+
+# Ignore all files in the current directory
+*.*
+
+# But keep the .gitignore file itself
+!.gitignore 
